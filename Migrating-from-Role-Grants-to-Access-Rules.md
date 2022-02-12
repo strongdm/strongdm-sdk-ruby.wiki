@@ -26,6 +26,7 @@ role = client.roles.create(role).role
 resource = SDM::Redis.new(
 	name: "Session Cache Server",
 	hostname: "example.com",
+        port: 6379,
 	port_override: 4020,
 	tags: {"env": "dev", "region": "us-west"},
 )
