@@ -1,16 +1,16 @@
 To increase flexibility when managing thousands of Resources, Role Grants have
 been deprecated in favor of Access Rules, which allow you to grant access based
-on Resource Tags and Type. Role Grants will be removed from the Ruby SDK by March 31, 2022.
+on Resource Tags and Type.
 
 The following examples demonstrate the deprecated Role Grants, Dynamic Access
 Rules with Tags and Resource Types, and Static Access Rules for backwards
 compatibility with Role Grants.
 
 ## Important Versioning Caveat
-This guide only applies to version 1.0.35 and up of the Ruby SDK. Prior to
-1.0.35, the SDK includes only rudimentary beta support for access rules. Prior
+This guide only applies to version 2.0 and up of the Ruby SDK. Prior to
+2.0, the SDK includes only rudimentary beta support for access rules. Prior
 to 1.0.26, it does not support access rules at all. We strongly recommend
-upgrading to 1.0.35 when it is available.
+upgrading to 2.0 when it is available.
 
 ## Role Grants (deprecated)
 
